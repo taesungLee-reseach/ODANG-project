@@ -1,0 +1,73 @@
+{
+  "files": {
+    "terrain": "../data/map.csv",
+    "ballistics": "../data/firedata.csv",
+    "model": "../models/mustbest.pt"
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5000
+  },
+  "mission": {
+    "start": [
+      133,
+      102
+    ],
+    "route_goal": [
+      144,
+      111
+    ],
+    "maximum_elevation": 9.0,
+    "destination": {
+      "x": 182.0,
+      "y": 0.0,
+      "z": 74.0
+    },
+    "firing_waypoints": [
+      {
+        "index": 3,
+        "target": {
+          "x": 172.0,
+          "y": 0.0,
+          "z": 182.0
+        }
+      }
+    ]
+  },
+  "navigation": {
+    "arrival_distance": 5.0,
+    "heading_tolerance": 3.0,
+    "forward_weight": 0.7,
+    "turn_weight": 0.3
+  },
+  "detection": {
+    "confidence": 0.25,
+    "class_id": 0,
+    "class_name": "enemy",
+    "horizontal_fov": 60.0,
+    "initial_width": 256,
+    "initial_height": 448
+  },
+  "aiming": {
+    "yaw_deadzone": 3.0,
+    "pitch_deadzone": 1.0,
+    "smoothing": 0.7,
+    "minimum_change": 0.5,
+    "stable_observations": 3,
+    "search_command": "Q",
+    "search_weight": 0.1,
+    "target_height": 1.8,
+    "focal_length": 500.0,
+    "fallback_distance": 50.0,
+    "distance_offset": 2.0,
+    "pitch_offset": 5.0,
+    "yaw_scale": 20.0,
+    "yaw_max_weight": 0.08,
+    "yaw_min_weight": 0.02,
+    "pitch_scale": 30.0,
+    "pitch_max_weight": 0.15,
+    "pitch_min_weight": 0.03,
+    "maximum_retries": 3,
+    "retry_pitch_step": 1.0
+  }
+}
